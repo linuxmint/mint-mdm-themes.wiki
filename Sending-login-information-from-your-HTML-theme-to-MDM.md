@@ -37,7 +37,7 @@ A good way to do it may be to always call `alert("USER###joe")`, then wait for M
 
 But you also have to prevent the user from sending input while MDM is waiting before replying to an invalid login attempt. Anything sent during that time will also be ignored by MDM. The best way to deal with MDM's waiting periods is probably to temporarily block all user inputs.
 
-I will try to create a JS library that provides an easy to use interface for a single-step login as well as the traditional two steps. The version I'm currently using in my own theme ([MDModern](https://github.com/philer/MDModern)) works for most cases but I recently discovered some issues which is the main reason for me writing this. Feel free to contact [me](https://github.com/philer) if you have any questions or suggestions.
+I will try to create a JS library that provides an easy to use interface for a single-step login as well as the traditional two steps. The version I'm currently using in my own theme ([MDModern](https://github.com/philer/MDModern)) works for most cases but I recently discovered some issues which is the main reason for me writing this. Feel free to contact [me at forums.linuxmint.com](http://forums.linuxmint.com/memberlist.php?mode=viewprofile&u=148970) if you have any questions or suggestions.
 
 ---
 ¹ Note that both of these functions will be called with a string parameter. Since that parameter may be translated into different language we cannot rely on a definitive value.
